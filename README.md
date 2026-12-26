@@ -14,7 +14,7 @@ I'm an Electronics & Communication Engineering undergraduate focused on turning 
 ---
 
 ### 📌 Featured Project
-**[4-Digit Hardware Digital Combination Lock](#https://github.com/Ujvalkrishna/cd4017-digital-combination-lock)
+**[4-Digit Hardware Digital Combination Lock](https://github.com/Ujvalkrishna/cd4017-digital-combination-lock)
 - Designed and built a discrete logic digital combination lock (`2946`) without a microcontroller.
 - **Key Components:** `74HC14` Schmitt trigger (debouncing), `74HC74` D flip-flops, `74HC08`/`74HC32` logic gates, `74192` mistake counter, and a `555` monostable lockout timer.
 - Includes complete circuit schematics, component table, and project poster documentation.
